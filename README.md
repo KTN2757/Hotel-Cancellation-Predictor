@@ -12,7 +12,7 @@ project/
 |   |-- model.py
 |   └-- preprocessing.py
 |-- notebook/
-|   └-- main.ipynb
+|   └-- main.ipynb (WIP)
 |-- LICENSE
 |-- requirements.txt
 └-- README.md
