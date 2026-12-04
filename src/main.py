@@ -21,3 +21,5 @@ eval_test = md.evaluate_model(fitted_model, split["X_test"], split["Y_test"])
 
 print(f"Validation Split Evaluation: {eval_valid}")
 print(f"Test Split Evaluation: {eval_test}")
+
+md.save_model(fitted_model, cf.model_output_path)
