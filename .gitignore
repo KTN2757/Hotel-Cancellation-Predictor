@@ -1,0 +1,4 @@
+.venv/
+src/__pycache__/
+data/hotel_bookings.csv
+notebook/.ipynb_checkpoints/
