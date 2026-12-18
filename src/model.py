@@ -17,7 +17,7 @@ def build_model(preprocessor, random_state=0):
             (
                 "model",
                 RandomForestClassifier(
-                    n_jobs=-1, random_state=random_state, class_weight="balanced"
+                    n_estimators=350, max_depth=27, n_jobs=-1, random_state=random_state
                 ),
             ),
         ]
